@@ -1,0 +1,242 @@
+<resources>
+    <string name="app_name">Tarongo Call</string>
+    <string name="app_tagline">Offline Bluetooth, Wi-Fi &amp; SIM calling</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_connect">Connect</string>
+    <string name="nav_nearby">Nearby</string>
+    <string name="nav_sim_call">SIM Call</string>
+    <string name="nav_history">History</string>
+
+    <!-- Status Pills -->
+    <string name="status_sim_data_off">SIM Data Off (Offline)</string>
+    <string name="status_sim_data_on">SIM Data On</string>
+    <string name="status_airplane_mode">Airplane Mode</string>
+    <string name="status_listening">Ready for calls</string>
+    <string name="status_not_listening">Receiver Off</string>
+
+    <!-- Permissions -->
+    <string name="permission_needed_title">Permission Needed</string>
+    <string name="permission_bt_desc">Allow Bluetooth to discover and call nearby phones.</string>
+    <string name="permission_wifi_desc">Allow Nearby Wi-Fi devices for Wi-Fi Direct discovery.</string>
+    <string name="permission_audio_desc">Microphone access is required for voice calls.</string>
+    <string name="permission_sim_desc">Allow Phone permissions to dial, detect, and answer SIM calls.</string>
+    <string name="btn_grant_permission">Grant</string>
+
+    <!-- Bluetooth & Wi-Fi Discovery -->
+    <string name="bluetooth_section">Bluetooth Devices</string>
+    <string name="wifi_section">Wi-Fi Direct / Hotspot</string>
+    <string name="saved_peers_section">Saved Devices</string>
+    <string name="nearby_scan">Scan Nearby</string>
+    <string name="scanning">Scanning…</string>
+    <string name="make_discoverable">Discoverable</string>
+    <string name="bt_enable">Enable BT</string>
+    <string name="wifi_ip_label">Your IP Address</string>
+    <string name="wifi_ip_unavailable">Connect to hotspot or Wi-Fi</string>
+    <string name="wifi_manual_connect">Call by IP</string>
+    <string name="wifi_ip_hint">e.g. 192.168.43.1</string>
+    <string name="wifi_peer_name_hint">Device name (optional)</string>
+    <string name="wifi_no_peers">No Wi-Fi peers found yet.</string>
+    <string name="bt_no_peers">No paired or nearby Bluetooth devices found.</string>
+    <string name="bt_paired_label">Paired</string>
+    <string name="bt_nearby_label">Nearby</string>
+    <string name="wifi_direct_label">Wi-Fi Direct</string>
+    <string name="wifi_lan_label">Local Wi-Fi</string>
+    <string name="btn_call">Call</string>
+    <string name="btn_connect">Connect</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_copy_ip">Copy IP</string>
+    <string name="ip_copied">IP address copied</string>
+    <string name="listen_mode_title">Incoming Call Receiver</string>
+    <string name="listen_mode_subtitle">Keep on to receive offline Bluetooth or Wi-Fi calls</string>
+    <string name="device_name_label">My Device Name</string>
+
+    <!-- Active Voice Call Overlay -->
+    <string name="call_state_calling">Calling…</string>
+    <string name="call_state_ringing">Incoming call…</string>
+    <string name="call_state_connecting">Connecting…</string>
+    <string name="call_state_connected">Connected</string>
+    <string name="call_state_ended">Call ended</string>
+    <string name="btn_accept">Accept</string>
+    <string name="btn_reject">Decline</string>
+    <string name="btn_end_call">End Call</string>
+    <string name="btn_mute">Mute</string>
+    <string name="btn_unmute">Unmute</string>
+    <string name="btn_speaker">Speaker</string>
+    <string name="btn_earpiece">Earpiece</string>
+    <string name="notif_channel_call">Active Voice Call</string>
+    <string name="notif_channel_desc">Notifications for offline Bluetooth and Wi-Fi calls</string>
+    <string name="notif_listening_title">Tarongo Call Ready</string>
+    <string name="notif_listening_text">Listening for incoming Bluetooth &amp; Wi-Fi calls</string>
+    <string name="call_minimize">Minimize</string>
+    <string name="call_tap_to_return">Tap to return to call</string>
+    <string name="call_mode_mesh_offline">Mesh Voice • Offline</string>
+    <string name="call_mode_sim_offline">SIM Network • No Data Needed</string>
+    <string name="call_status_muted">Mic Muted</string>
+    <string name="call_status_speaker">Speaker On</string>
+    <string name="call_status_mic_live">Mic Live</string>
+    <string name="call_status_earpiece">Earpiece</string>
+    <string name="call_retry_btn">Retry Call</string>
+
+    <!-- SIM Dialer -->
+    <string name="sim_header_title">SIM Call Dialer</string>
+    <string name="sim_no_sim">No SIM detected</string>
+    <string name="sim_ready">Ready for SIM calls (no internet needed)</string>
+    <string name="sim_incoming_title">Incoming SIM Call</string>
+    <string name="sim_active_title">Active SIM Call</string>
+    <string name="sim_unknown_caller">Unknown number</string>
+    <string name="sim_number_hint">Enter number</string>
+    <string name="sim_slot_prefix">SIM</string>
+    <string name="sim_info_note">Carrier SIM calls work with mobile data off. Use Bluetooth or Wi-Fi from the Connect tab for offline phone-to-phone voice calling.</string>
+    <string name="sim_call_answer_error">Answer permission is not granted on this device.</string>
+
+    <!-- History -->
+    <string name="history_title">Call History</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_bt">Bluetooth</string>
+    <string name="history_filter_wifi">Wi-Fi</string>
+    <string name="history_filter_sim">SIM</string>
+    <string name="history_empty_title">No call history yet</string>
+    <string name="history_empty_desc">Your Bluetooth, Wi-Fi, and SIM calls will appear here.</string>
+    <string name="history_clear_all">Clear all</string>
+    <string name="history_clear_confirm_title">Clear all history?</string>
+    <string name="history_clear_confirm_desc">All Bluetooth, Wi-Fi, and SIM call records will be deleted.</string>
+    <string name="history_delete">Delete</string>
+    <string name="dir_incoming">Incoming</string>
+    <string name="dir_outgoing">Outgoing</string>
+    <string name="dir_missed">Missed</string>
+
+    <!-- Quick Guide -->
+    <string name="guide_title">How to Use</string>
+    <string name="guide_bt_title">1. Bluetooth Calling (Data Off)</string>
+    <string name="guide_bt_desc">Open the app on both phones and keep Incoming Call Receiver on. Pair via Bluetooth or tap Scan Nearby, then tap Call.</string>
+    <string name="guide_wifi_title">2. Wi-Fi / Hotspot Calling</string>
+    <string name="guide_wifi_desc">Turn on hotspot on one phone (mobile data off) and connect the second phone. Scan QR or enter IP to call with clearer range.</string>
+    <string name="guide_sim_title">3. SIM Calling &amp; Forwarding</string>
+    <string name="guide_sim_desc">Select SIM 1/2 in the SIM Call tab to dial or answer calls. Use Call Forwarding (MMI) to legally route calls to a second phone.</string>
+
+    <!-- Nearby Discovery -->
+    <string name="nearby_title">Nearby Mesh Devices</string>
+    <string name="nearby_subtitle">Offline Bluetooth &amp; Wi-Fi Direct peers</string>
+    <string name="nearby_search_hint">Search name, IP, or MAC…</string>
+    <string name="nearby_rescan">Rescan</string>
+    <string name="nearby_stop_scan">Stop Scan</string>
+    <string name="nearby_filter_all">All</string>
+    <string name="nearby_filter_bt">Bluetooth</string>
+    <string name="nearby_filter_wifi">Wi-Fi Direct</string>
+    <string name="nearby_filter_ready">Ready</string>
+    <string name="nearby_empty_title">No mesh devices found</string>
+    <string name="nearby_empty_desc">Enable Bluetooth or Wi-Fi Direct on both phones with receiver mode active and scan again.</string>
+    <string name="nearby_empty_filter_desc">No devices match this filter. Clear filters or scan again.</string>
+    <string name="nearby_start_scan_btn">Start Scan</string>
+    <string name="nearby_view_all_cta">View All</string>
+    <string name="nearby_mesh_ready">Mesh Ready</string>
+    <string name="nearby_pair_first">Connect</string>
+    <string name="nearby_signal_strong">Strong signal</string>
+    <string name="nearby_signal_medium">Medium signal</string>
+    <string name="nearby_signal_weak">Weak signal</string>
+    <string name="nearby_address_copied">Address copied</string>
+    <string name="nearby_peer_count_format">%1$d devices found</string>
+    <string name="nearby_mesh_tip">Tap Call next to any paired Bluetooth or Wi-Fi Direct IP peer for direct offline calling.</string>
+    <string name="nearby_refresh_paired">Refresh paired list</string>
+    <string name="nearby_detail_channel">Channel</string>
+    <string name="nearby_detail_address">Address</string>
+    <string name="nearby_detail_port">Port</string>
+    <string name="nearby_detail_signal">Signal</string>
+    <string name="nearby_detail_copy">Copy Address</string>
+
+    <!-- Two-Phone SIM Bridge -->
+    <string name="bridge_title">Two-Phone SIM Bridge</string>
+    <string name="bridge_subtitle">Share call controls &amp; hotspot across two phones</string>
+    <string name="bridge_open_cta">Open Bridge</string>
+    <string name="bridge_role_host">SIM Host (Phone 1)</string>
+    <string name="bridge_role_host_desc">This phone has the SIM</string>
+    <string name="bridge_role_client">Companion (Phone 2)</string>
+    <string name="bridge_role_client_desc">Uses host call &amp; hotspot</string>
+    <string name="bridge_start_host">Start Host Server</string>
+    <string name="bridge_stop_host">Stop Server</string>
+    <string name="bridge_connect_host">Connect to Host</string>
+    <string name="bridge_disconnect">Disconnect</string>
+    <string name="bridge_host_ip_label">Host IP Address</string>
+    <string name="bridge_remote_dial_title">Dial via Host SIM</string>
+    <string name="bridge_remote_dial_btn">Send Call</string>
+    <string name="bridge_remote_ring_title">Host SIM Ringing!</string>
+    <string name="bridge_remote_active_title">Host SIM Call Active</string>
+    <string name="bridge_internet_title">Internet &amp; Hotspot Sharing</string>
+    <string name="bridge_host_data_on">Host Data On</string>
+    <string name="bridge_host_data_off">Host Data Off</string>
+    <string name="bridge_open_hotspot">Hotspot Settings</string>
+    <string name="bridge_open_mobile_data">Mobile Data</string>
+    <string name="bridge_open_wifi">Wi-Fi Settings</string>
+    <string name="bridge_request_internet">Ask host to enable hotspot/data</string>
+    <string name="bridge_incoming_net_req">Companion requested hotspot/internet access!</string>
+    <string name="bridge_log_title">Live Bridge Activity</string>
+    <string name="bridge_os_note">Note: Android requires tapping Hotspot and Mobile Data in system settings and does not let apps relay raw GSM call audio. This bridge safely syncs call alerts, dial/answer/end controls, and hotspot requests between both phones.</string>
+
+    <!-- System Support & Virtual Telecom Integration -->
+    <string name="sys_support_title">System &amp; Audio Settings</string>
+    <string name="sys_support_subtitle">Telecom integration, audio quality &amp; language</string>
+    <string name="sys_score_label">System Readiness</string>
+    <string name="sys_status_active">Active</string>
+    <string name="sys_status_inactive">Inactive</string>
+    <string name="sys_dialer_title">Default Phone App (InCallService)</string>
+    <string name="sys_dialer_desc">Lets Android route native SIM calls through this app for answer, end, mute, and speaker control.</string>
+    <string name="sys_dialer_btn">Set as Default</string>
+    <string name="sys_account_title">Virtual Calling Account (ConnectionService)</string>
+    <string name="sys_account_desc">Registers the Tarongo virtual calling account in TelecomManager for headset and call-focus support.</string>
+    <string name="sys_account_register_btn">Register Account</string>
+    <string name="sys_account_settings_btn">Calling Accounts</string>
+    <string name="sys_account_remove_btn">Remove</string>
+    <string name="sys_battery_title">Background Reliability (Battery)</string>
+    <string name="sys_battery_desc">Disable battery restrictions so offline Bluetooth, Wi-Fi, and SIM Bridge listeners stay awake.</string>
+    <string name="sys_battery_btn">Open Battery Settings</string>
+    <string name="sys_perms_title">SIM &amp; Audio Permissions</string>
+    <string name="sys_perms_desc">Required to dial, detect, answer SIM calls and stream microphone audio.</string>
+    <string name="sys_os_limit_title">About Android OS Limits</string>
+    <string name="sys_os_limit_desc">Standard apps officially support InCallService, ConnectionService, and ROLE_DIALER (integrated here). Raw GSM audio capture and silent hotspot toggling require factory-signed system ROM privileges.</string>
+
+    <!-- Language Toggle -->
+    <string name="lang_switch_label">বাংলা</string>
+    <string name="lang_section_title">App Language</string>
+    <string name="lang_bn">বাংলা</string>
+    <string name="lang_en">English</string>
+
+    <!-- Audio Quality & Mesh Reliability -->
+    <string name="audio_settings_title">Mesh Audio Quality &amp; Echo Cancel</string>
+    <string name="audio_quality_label">Voice Quality</string>
+    <string name="audio_echo_title">Echo Cancellation (AEC)</string>
+    <string name="audio_echo_desc">Reduces feedback while using speakerphone</string>
+    <string name="audio_noise_title">Noise Suppression (NS)</string>
+    <string name="audio_noise_desc">Filters background noise for clearer speech</string>
+    <string name="audio_reconnect_title">Auto-Reconnect Prompt</string>
+    <string name="audio_reconnect_desc">Shows quick retry when a mesh call drops</string>
+
+    <!-- QR Pairing -->
+    <string name="qr_host_card_title">Quick Pairing QR Code</string>
+    <string name="qr_host_card_desc">Scan this QR code from the companion phone to connect</string>
+    <string name="qr_scan_button">Scan QR to Connect</string>
+    <string name="qr_scan_title">Scan Host QR Code</string>
+    <string name="qr_scan_hint">Align the SIM host QR code inside the box</string>
+    <string name="qr_invalid_code">Not a valid Tarongo Call QR code</string>
+    <string name="qr_camera_perm_desc">Allow camera access to scan the host QR code</string>
+
+    <!-- Legal Carrier Call Forwarding MMI Setup -->
+    <string name="fwd_title">Call Forwarding (MMI)</string>
+    <string name="fwd_subtitle">Route calls to a second phone via carrier codes</string>
+    <string name="fwd_open_cta">Setup</string>
+    <string name="fwd_target_number_label">Forward calls to number</string>
+    <string name="fwd_always_title">Always Forward</string>
+    <string name="fwd_always_desc">Send all incoming calls to the second number</string>
+    <string name="fwd_busy_title">When Busy</string>
+    <string name="fwd_busy_desc">Forward when your line is busy</string>
+    <string name="fwd_unanswered_title">When Unanswered</string>
+    <string name="fwd_unanswered_desc">Forward if you do not pick up</string>
+    <string name="fwd_unreachable_title">When Unreachable</string>
+    <string name="fwd_unreachable_desc">Forward when powered off or out of coverage</string>
+    <string name="fwd_enable_btn">Enable</string>
+    <string name="fwd_status_btn">Status</string>
+    <string name="fwd_disable_btn">Disable</string>
+    <string name="fwd_cancel_all_btn">Cancel All Forwarding</string>
+    <string name="fwd_carrier_note">Note: These codes use your mobile carrier\'s official GSM/MMI service without internet. Standard carrier forwarding charges may apply.</string>
+</resources>

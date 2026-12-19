@@ -1,0 +1,244 @@
+<resources>
+    <string name="app_name">তরঙ্গ কল</string>
+    <string name="app_tagline">ইন্টারনেট ছাড়াই ব্লুটুথ, ওয়াই-ফাই ও সিম কল</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_connect">সংযোগ</string>
+    <string name="nav_sim_call">সিম কল</string>
+    <string name="nav_history">ইতিহাস</string>
+
+    <!-- Status Pills -->
+    <string name="status_sim_data_off">সিম নেট বন্ধ (অফলাইন)</string>
+    <string name="status_sim_data_on">সিম নেট চালু</string>
+    <string name="status_airplane_mode">এয়ারপ্লেন মোড</string>
+    <string name="status_listening">কলের জন্য প্রস্তুত</string>
+    <string name="status_not_listening">রিসিভ সার্ভার বন্ধ</string>
+
+    <!-- Permissions -->
+    <string name="permission_needed_title">প্রয়োজনীয় অনুমতি দিন</string>
+    <string name="permission_bt_desc">ব্লুটুথ দিয়ে আশেপাশের ফোন খুঁজতে ও কথা বলতে অনুমতি দিন।</string>
+    <string name="permission_wifi_desc">ওয়াই-ফাই ডিরেক্ট ও লোকাল নেটওয়ার্কে ফোন খুঁজতে অনুমতি দিন।</string>
+    <string name="permission_audio_desc">মাইক্রোফোনে কথা বলার জন্য অডিও অনুমতি প্রয়োজন।</string>
+    <string name="permission_sim_desc">সিম দিয়ে কল করতে, নম্বর দেখতে ও কল রিসিভ করতে ফোন অনুমতি দিন।</string>
+    <string name="btn_grant_permission">অনুমতি দিন</string>
+
+    <!-- Bluetooth & Wi-Fi Discovery -->
+    <string name="bluetooth_section">ব্লুটুথ ডিভাইস</string>
+    <string name="wifi_section">ওয়াই-ফাই ডিরেক্ট / হটস্পট</string>
+    <string name="saved_peers_section">সংরক্ষিত ডিভাইস</string>
+    <string name="nearby_scan">আশেপাশে খুঁজুন</string>
+    <string name="scanning">খোঁজা হচ্ছে…</string>
+    <string name="make_discoverable">দৃশ্যমান করুন</string>
+    <string name="bt_enable">ব্লুটুথ চালু</string>
+    <string name="wifi_ip_label">আপনার আইপি ঠিকানা</string>
+    <string name="wifi_ip_unavailable">হটস্পট বা ওয়াই-ফাই সংযুক্ত করুন</string>
+    <string name="wifi_manual_connect">আইপি দিয়ে কল করুন</string>
+    <string name="wifi_ip_hint">যেমন: 192.168.43.1</string>
+    <string name="wifi_peer_name_hint">ডিভাইসের নাম (ঐচ্ছিক)</string>
+    <string name="wifi_no_peers">কোনো ওয়াই-ফাই ডিভাইস পাওয়া যায়নি।</string>
+    <string name="bt_no_peers">কোনো পেয়ার বা কাছাকাছি ব্লুটুথ ডিভাইস নেই।</string>
+    <string name="bt_paired_label">পেয়ার করা</string>
+    <string name="bt_nearby_label">আশেপাশে</string>
+    <string name="wifi_direct_label">ওয়াই-ফাই ডিরেক্ট</string>
+    <string name="wifi_lan_label">লোকাল ওয়াই-ফাই</string>
+    <string name="btn_call">কল</string>
+    <string name="btn_connect">সংযুক্ত</string>
+    <string name="btn_cancel">বাতিল</string>
+    <string name="btn_close">বন্ধ করুন</string>
+    <string name="btn_copy_ip">আইপি কপি করুন</string>
+    <string name="ip_copied">আইপি কপি করা হয়েছে</string>
+    <string name="listen_mode_title">ইনকামিং কল রিসিভ মোড</string>
+    <string name="listen_mode_subtitle">অন্য ফোন থেকে ব্লুটুথ বা ওয়াই-ফাই কল আসতে এটি চালু রাখুন</string>
+    <string name="device_name_label">আমার ফোনের নাম</string>
+
+    <!-- Active Voice Call Overlay -->
+    <string name="call_state_calling">কল যাচ্ছে…</string>
+    <string name="call_state_ringing">ইনকামিং কল আসছে…</string>
+    <string name="call_state_connecting">সংযুক্ত হচ্ছে…</string>
+    <string name="call_state_connected">কথা চলছে</string>
+    <string name="call_state_ended">কল শেষ হয়েছে</string>
+    <string name="btn_accept">রিসিভ</string>
+    <string name="btn_reject">কাটুন</string>
+    <string name="btn_end_call">কল কাটুন</string>
+    <string name="btn_mute">মিউট</string>
+    <string name="btn_unmute">আনমিউট</string>
+    <string name="btn_speaker">স্পিকার</string>
+    <string name="btn_earpiece">ইয়ারপিস</string>
+    <string name="notif_channel_call">সক্রিয় ভয়েস কল</string>
+    <string name="notif_channel_desc">ব্লুটুথ ও ওয়াই-ফাই অফলাইন ভয়েস কলের বিজ্ঞপ্তি</string>
+    <string name="notif_listening_title">তরঙ্গ কল প্রস্তুত</string>
+    <string name="notif_listening_text">ব্লুটুথ ও ওয়াই-ফাই ইনকামিং কলের জন্য অপেক্ষা করছে</string>
+
+    <!-- SIM Dialer -->
+    <string name="sim_header_title">সিম কল ডায়ালার</string>
+    <string name="sim_no_sim">কোনো সিম শনাক্ত হয়নি</string>
+    <string name="sim_ready">সিম কলের জন্য প্রস্তুত (ইন্টারনেট ছাড়াই)</string>
+    <string name="sim_incoming_title">সিম কল আসছে</string>
+    <string name="sim_active_title">সিম কল চলছে</string>
+    <string name="sim_unknown_caller">অজানা নম্বর</string>
+    <string name="sim_number_hint">নম্বর লিখুন</string>
+    <string name="sim_slot_prefix">সিম</string>
+    <string name="sim_info_note">মোবাইল ডেটা বন্ধ থাকলেও সিম নেটওয়ার্কে সরাসরি কল করা ও রিসিভ করা যায়। ইন্টারনেট ছাড়া দুই ফোনে সরাসরি কথা বলতে সংযোগ ট্যাব থেকে ব্লুটুথ বা ওয়াই-ফাই ব্যবহার করুন।</string>
+    <string name="sim_call_answer_error">এই ডিভাইসে সরাসরি কল রিসিভের অনুমতি দেওয়া হয়নি।</string>
+
+    <!-- History -->
+    <string name="history_title">কল ইতিহাস</string>
+    <string name="history_filter_all">সব</string>
+    <string name="history_filter_bt">ব্লুটুথ</string>
+    <string name="history_filter_wifi">ওয়াই-ফাই</string>
+    <string name="history_filter_sim">সিম</string>
+    <string name="history_empty_title">কোনো কল ইতিহাস নেই</string>
+    <string name="history_empty_desc">ব্লুটুথ, ওয়াই-ফাই বা সিম দিয়ে কল করলে এখানে দেখা যাবে।</string>
+    <string name="history_clear_all">সব মুছুন</string>
+    <string name="history_clear_confirm_title">সব ইতিহাস মুছবেন?</string>
+    <string name="history_clear_confirm_desc">আপনার সকল ব্লুটুথ, ওয়াই-ফাই ও সিম কলের রেকর্ড স্থায়ীভাবে মুছে যাবে।</string>
+    <string name="history_delete">মুছুন</string>
+    <string name="dir_incoming">ইনকামিং</string>
+    <string name="dir_outgoing">আউটগোয়িং</string>
+    <string name="dir_missed">মিসড কল</string>
+
+    <!-- Quick Guide Dialog -->
+    <string name="guide_title">কীভাবে ব্যবহার করবেন</string>
+    <string name="guide_bt_title">১. ব্লুটুথ দিয়ে কথা (সিম নেট অফ)</string>
+    <string name="guide_bt_desc">দুই ফোনে এই অ্যাপ খুলে "ইনকামিং কল রিসিভ মোড" চালু রাখুন। ফোনের সেটিংস থেকে ব্লুটুথ পেয়ার করে নিন বা "আশেপাশে খুঁজুন" চাপুন। ডিভাইসের পাশে কল বাটনে চাপলেই কথা বলা শুরু হবে।</string>
+    <string name="guide_wifi_title">২. ওয়াই-ফাই / হটস্পট দিয়ে কথা</string>
+    <string name="guide_wifi_desc">মোবাইল ডেটা বন্ধ করে এক ফোনের হটস্পট চালু করুন এবং অন্য ফোনটি সেই হটস্পটে যুক্ত করুন। অথবা ওয়াই-ফাই ডিরেক্ট দিয়ে খুঁজুন। আইপি ঠিকানা লিখে বা ডিভাইস কার্ডে ট্যাপ করে দূরপাল্লার স্পষ্ট কথা বলুন।</string>
+    <string name="guide_sim_title">৩. সিম কল করা ও রিসিভ</string>
+    <string name="guide_sim_desc">"সিম কল" ট্যাবে গিয়ে সিম ১/২ বেছে সরাসরি কল করুন। সিম কল এলে অ্যাপের ভেতর থেকেই রিসিভ বা কাটতে পারবেন (ফোন ও কল উত্তর দেওয়ার অনুমতি চালু থাকলে)।</string>
+
+    <!-- Nearby Mesh Discovery Screen -->
+    <string name="nav_nearby">আশেপাশে</string>
+    <string name="nearby_title">আশেপাশের মেশ ডিভাইস</string>
+    <string name="nearby_subtitle">ইন্টারনেট ছাড়াই ব্লুটুথ ও ওয়াই-ফাই ডিরেক্ট ডিভাইস</string>
+    <string name="nearby_search_hint">নাম, আইপি বা ম্যাক ঠিকানা খুঁজুন…</string>
+    <string name="nearby_rescan">আবার খুঁজুন</string>
+    <string name="nearby_stop_scan">স্ক্যান থামান</string>
+    <string name="nearby_filter_all">সব</string>
+    <string name="nearby_filter_bt">ব্লুটুথ</string>
+    <string name="nearby_filter_wifi">ওয়াই-ফাই ডিরেক্ট</string>
+    <string name="nearby_filter_ready">কল প্রস্তুত</string>
+    <string name="nearby_empty_title">কোনো মেশ ডিভাইস পাওয়া যায়নি</string>
+    <string name="nearby_empty_desc">দুটি ফোনেই ব্লুটুথ বা ওয়াই-ফাই ডিরেক্ট চালু করুন এবং এই অ্যাপের "রিসিভ মোড" সক্রিয় রেখে আবার স্ক্যান করুন।</string>
+    <string name="nearby_empty_filter_desc">এই ফিল্টারে কোনো ডিভাইস নেই। ফিল্টার পরিবর্তন করুন বা নতুন করে খুঁজুন।</string>
+    <string name="nearby_start_scan_btn">স্ক্যান শুরু করুন</string>
+    <string name="nearby_view_all_cta">সব ডিভাইস দেখুন</string>
+    <string name="nearby_mesh_ready">মেশ প্রস্তুত</string>
+    <string name="nearby_pair_first">সংযোগ দিন</string>
+    <string name="nearby_signal_strong">শক্তিশালী সিগন্যাল</string>
+    <string name="nearby_signal_medium">মাঝারি সিগন্যাল</string>
+    <string name="nearby_signal_weak">দুর্বল সিগন্যাল</string>
+    <string name="nearby_address_copied">ঠিকানা কপি করা হয়েছে</string>
+    <string name="nearby_peer_count_format">%1$d টি ডিভাইস পাওয়া গেছে</string>
+    <string name="nearby_mesh_tip">দুটি ফোনের মধ্যে সরাসরি ভয়েস কল বা হটস্পট মেশ কলের জন্য ডিভাইসের পাশে কল বাটনে ট্যাপ করুন।</string>
+    <string name="nearby_refresh_paired">পেয়ার তালিকা রিফ্রেশ</string>
+    <string name="nearby_detail_channel">মাধ্যম</string>
+    <string name="nearby_detail_address">ঠিকানা</string>
+    <string name="nearby_detail_port">পোর্ট</string>
+    <string name="nearby_detail_signal">সিগন্যাল</string>
+    <string name="nearby_detail_copy">ঠিকানা কপি করুন</string>
+
+    <!-- Active Voice Call Controls -->
+    <string name="call_minimize">মিনিমাইজ করুন</string>
+    <string name="call_tap_to_return">কলে ফিরে যেতে ট্যাপ করুন</string>
+    <string name="call_mode_mesh_offline">মেশ ভয়েস • অফলাইন</string>
+    <string name="call_mode_sim_offline">সিম নেটওয়ার্ক • ইন্টারনেট ছাড়া</string>
+    <string name="call_status_muted">মাইক মিউট আছে</string>
+    <string name="call_status_speaker">স্পিকার চালু আছে</string>
+    <string name="call_status_mic_live">মাইক চালু</string>
+    <string name="call_status_earpiece">ইয়ারপিস</string>
+
+    <!-- Two-Phone SIM Bridge -->
+    <string name="bridge_title">টু-ফোন সিম ব্রিজ</string>
+    <string name="bridge_subtitle">একটি ফোনের সিম ও ইন্টারনেট দুই ফোনে ব্যবহার করুন</string>
+    <string name="bridge_open_cta">ব্রিজ খুলুন</string>
+    <string name="bridge_role_host">সিম হোস্ট (ফোন ১)</string>
+    <string name="bridge_role_host_desc">এই ফোনে সিম খোলা আছে</string>
+    <string name="bridge_role_client">সঙ্গী ফোন (ফোন ২)</string>
+    <string name="bridge_role_client_desc">হোস্টের সিম ও নেট ব্যবহার করবে</string>
+    <string name="bridge_start_host">হোস্ট সার্ভার চালু করুন</string>
+    <string name="bridge_stop_host">সার্ভার বন্ধ করুন</string>
+    <string name="bridge_connect_host">হোস্টে যুক্ত হন</string>
+    <string name="bridge_disconnect">বিচ্ছিন্ন করুন</string>
+    <string name="bridge_host_ip_label">হোস্ট আইপি ঠিকানা</string>
+    <string name="bridge_remote_dial_title">হোস্ট সিম দিয়ে কল করুন</string>
+    <string name="bridge_remote_dial_btn">সিম কল পাঠান</string>
+    <string name="bridge_remote_ring_title">হোস্ট সিমে কল আসছে!</string>
+    <string name="bridge_remote_active_title">হোস্ট সিম কল চলছে</string>
+    <string name="bridge_internet_title">ইন্টারনেট ও হটস্পট শেয়ার</string>
+    <string name="bridge_host_data_on">হোস্ট ডেটা চালু</string>
+    <string name="bridge_host_data_off">হোস্ট ডেটা বন্ধ</string>
+    <string name="bridge_open_hotspot">হটস্পট সেটিংস</string>
+    <string name="bridge_open_mobile_data">মোবাইল ডেটা সেটিংস</string>
+    <string name="bridge_open_wifi">ওয়াই-ফাই সেটিংস</string>
+    <string name="bridge_request_internet">হোস্টকে নেট/হটস্পট চালু করতে বলুন</string>
+    <string name="bridge_incoming_net_req">সঙ্গী ফোন ইন্টারনেট/হটস্পট চালু করতে অনুরোধ করেছে!</string>
+    <string name="bridge_log_title">লাইভ ব্রিজ কার্যক্রম</string>
+    <string name="bridge_os_note">দ্রষ্টব্য: অ্যান্ড্রয়েডের নিরাপত্তার কারণে সিস্টেম সেটিংস থেকে হটস্পট ও মোবাইল ডেটা নিজে ট্যাপ করে চালু করতে হয় এবং সরাসরি সিম কলের অডিও অন্য ফোনে রিলে করা যায় না। তবে এই ব্রিজ দিয়ে দুই ফোন থেকেই ইনকামিং কল দেখা, রিসিভ/কাটা, কল করা ও ইন্টারনেট শেয়ার পরিচালনা করা যাবে।</string>
+
+    <!-- System Support & Virtual Telecom Integration -->
+    <string name="sys_support_title">সিস্টেম ও ভার্চুয়াল সাপোর্ট</string>
+    <string name="sys_support_subtitle">অ্যান্ড্রয়েড টেলিকম ও ডিফল্ট ডায়ালার ইন্টিগ্রেশন</string>
+    <string name="sys_score_label">সিস্টেম রেডিনেস</string>
+    <string name="sys_status_active">সক্রিয়</string>
+    <string name="sys_status_inactive">নিষ্ক্রিয়</string>
+    <string name="sys_dialer_title">ডিফল্ট ফোন অ্যাপ (InCallService)</string>
+    <string name="sys_dialer_desc">এটি চালু করলে অ্যান্ড্রয়েড সরাসরি এই অ্যাপের মাধ্যমে সিম কল রিসিভ, কাটা, মিউট ও স্পিকার নিয়ন্ত্রণ করতে দেবে।</string>
+    <string name="sys_dialer_btn">ডিফল্ট হিসেবে সেট করুন</string>
+    <string name="sys_account_title">ভার্চুয়াল কলিং অ্যাকাউন্ট (ConnectionService)</string>
+    <string name="sys_account_desc">সিস্টেম টেলিকম ফ্রেমওয়ার্কে "তরঙ্গ ভার্চুয়াল কল" অ্যাকাউন্ট নিবন্ধন করে হেডসেট বাটন ও কল ফোকাস সাপোর্ট দেয়।</string>
+    <string name="sys_account_register_btn">ভার্চুয়াল অ্যাকাউন্ট নিবন্ধন</string>
+    <string name="sys_account_settings_btn">কলিং অ্যাকাউন্ট সেটিংস</string>
+    <string name="sys_account_remove_btn">সরিয়ে ফেলুন</string>
+    <string name="sys_battery_title">ব্যাকগ্রাউন্ড সচল রাখা (ব্যাটারি)</string>
+    <string name="sys_battery_desc">স্ক্রিন বন্ধ থাকলেও অফলাইন ব্লুটুথ, ওয়াই-ফাই ও সিম ব্রিজ রিসিভ সার্ভার চালু রাখতে ব্যাটারি সীমাবদ্ধতা বন্ধ করুন।</string>
+    <string name="sys_battery_btn">ব্যাটারি সেটিংস খুলুন</string>
+    <string name="sys_perms_title">সিম ও অডিও সিস্টেম অনুমতি</string>
+    <string name="sys_perms_desc">কল করা, নম্বর দেখা, উত্তর দেওয়া ও মাইক্রোফোন অডিও চালু রাখতে অনুমতি প্রয়োজন।</string>
+    <string name="sys_os_limit_title">অ্যান্ড্রয়েড সিস্টেম সীমাবদ্ধতা সম্পর্কে</string>
+    <string name="sys_os_limit_desc">সাধারণ অ্যাপের জন্য অ্যান্ড্রয়েড অফিশিয়ালভাবে InCallService, ConnectionService ও ROLE_DIALER সাপোর্ট দেয় (যা এখানে যুক্ত করা হয়েছে)। তবে সিস্টেম-সাইন্ড / ফ্যাক্টরি ROM ছাড়া র\' সেলুলার GSM অডিও ক্যাপচার বা ইউজার ট্যাপ ছাড়া গোপনে হটস্পট/ডেটা অন করার অনুমতি কোনো অ্যাপই পায় না।</string>
+
+    <!-- Language Toggle -->
+    <string name="lang_switch_label">EN</string>
+    <string name="lang_section_title">অ্যাপের ভাষা</string>
+    <string name="lang_bn">বাংলা</string>
+    <string name="lang_en">English</string>
+
+    <!-- Audio Quality & Mesh Reliability Settings -->
+    <string name="audio_settings_title">মেশ অডিও কোয়ালিটি ও ইকো ক্যান্সেল</string>
+    <string name="audio_quality_label">ভয়েস কোয়ালিটি</string>
+    <string name="audio_echo_title">ইকো ক্যান্সেলেশন (AEC)</string>
+    <string name="audio_echo_desc">স্পিকারে কথা বলার সময় প্রতিধ্বনি কমায়</string>
+    <string name="audio_noise_title">নয়েজ সাপ্রেশন (NS)</string>
+    <string name="audio_noise_desc">আশেপাশের শব্দ কমিয়ে পরিষ্কার কণ্ঠ পাঠায়</string>
+    <string name="audio_reconnect_title">অটো-রিকানেক্ট সহায়তা</string>
+    <string name="audio_reconnect_desc">সংযোগ বিচ্ছিন্ন হলে দ্রুত পুনরায় কলের অপশন দেখায়</string>
+    <string name="call_retry_btn">আবার চেষ্টা করুন</string>
+
+    <!-- QR Pairing -->
+    <string name="qr_host_card_title">দ্রুত পেয়ারিং QR কোড</string>
+    <string name="qr_host_card_desc">সঙ্গী ফোন থেকে এই QR স্ক্যান করেই সরাসরি যুক্ত হোন</string>
+    <string name="qr_scan_button">QR স্ক্যান করে যুক্ত হন</string>
+    <string name="qr_scan_title">হোস্ট QR কোড স্ক্যান করুন</string>
+    <string name="qr_scan_hint">সিম হোস্ট ফোনের QR কোডটি বক্সের ভেতরে ধরুন</string>
+    <string name="qr_invalid_code">সঠিক তরঙ্গ কল QR কোড নয়</string>
+    <string name="qr_camera_perm_desc">QR কোড স্ক্যান করতে ক্যামেরা অনুমতি দিন</string>
+
+    <!-- Legal Carrier Call Forwarding MMI Setup -->
+    <string name="fwd_title">কল ফরওয়ার্ডিং (MMI)</string>
+    <string name="fwd_subtitle">অপারেটরের অফিশিয়াল কোডে দ্বিতীয় ফোনে কল পাঠান</string>
+    <string name="fwd_open_cta">সেটআপ</string>
+    <string name="fwd_target_number_label">যে নম্বরে কল ফরওয়ার্ড হবে</string>
+    <string name="fwd_always_title">সব কল ফরওয়ার্ড</string>
+    <string name="fwd_always_desc">সব ইনকামিং কল সরাসরি দ্বিতীয় নম্বরে যাবে</string>
+    <string name="fwd_busy_title">ব্যস্ত থাকলে</string>
+    <string name="fwd_busy_desc">ফোন ব্যস্ত থাকলে কল দ্বিতীয় নম্বরে যাবে</string>
+    <string name="fwd_unanswered_title">রিসিভ না করলে</string>
+    <string name="fwd_unanswered_desc">উত্তর না দিলে কল দ্বিতীয় নম্বরে যাবে</string>
+    <string name="fwd_unreachable_title">নেটওয়ার্কের বাইরে থাকলে</string>
+    <string name="fwd_unreachable_desc">ফোন বন্ধ বা কভারেজের বাইরে থাকলে ফরওয়ার্ড হবে</string>
+    <string name="fwd_enable_btn">চালু</string>
+    <string name="fwd_status_btn">অবস্থা</string>
+    <string name="fwd_disable_btn">বন্ধ</string>
+    <string name="fwd_cancel_all_btn">সব ফরওয়ার্ডিং বাতিল করুন</string>
+    <string name="fwd_carrier_note">দ্রষ্টব্য: এই কোডগুলো সরাসরি আপনার মোবাইল অপারেটরের বৈধ GSM/MMI সেবা ব্যবহার করে (ইন্টারনেট ছাড়াই)। অপারেটরভেদে কল ফরওয়ার্ডিং চার্জ প্রযোজ্য হতে পারে।</string>
+</resources>

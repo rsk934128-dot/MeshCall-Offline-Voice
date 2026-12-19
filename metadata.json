@@ -1,0 +1,6 @@
+{
+  "name": "তরঙ্গ কল",
+  "description": "ব্লুটুথ ও ওয়াই-ফাই দিয়ে ইন্টারনেট ছাড়াই মোবাইল টু মোবাইল কথা বলার এবং সিম কল করার ও রিসিভ করার অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
